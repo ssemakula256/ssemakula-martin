@@ -1,262 +1,230 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#07152f">
-<meta name="description" content="The official personal website of Ssemakula Martin. Learn. Practise. Create. Innovate.">
-<meta property="og:title" content="Ssemakula Martin | Official Website">
-<meta property="og:description" content="Learn. Practise. Create. Innovate.">
-<title>Ssemakula Martin | Official Website</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<style>
-:root{--navy:#07152f;--navy2:#10264d;--blue:#1765ee;--sky:#eaf1ff;--ink:#14213b;--muted:#64718a;--line:#e4eaf3;--paper:#f6f8fc;--white:#fff;--shadow:0 18px 55px #10264d12}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,90%);margin:auto}.topbar{position:sticky;top:0;z-index:50;background:#ffffffed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.navrow{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:11px;font:800 15px Manrope,sans-serif}.brandmark{width:40px;height:40px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center}.navlinks{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:800;color:#52617b}.navlinks a:hover{color:var(--blue)}.navlinks .navlogin{color:var(--blue)}.menubtn{display:none;border:0;background:none;font-size:25px;color:var(--navy)}.hero{padding:82px 0 72px;background:radial-gradient(circle at 82% 20%,#dce8ff 0,transparent 34%),linear-gradient(120deg,#f7f9fe,#eef3fc)}.heroGrid{display:grid;grid-template-columns:1.08fr .92fr;gap:6%;align-items:center}.eyebrow{font-size:11px;letter-spacing:.17em;text-transform:uppercase;font-weight:800;color:var(--blue);margin:0 0 16px}.hero h1{font:800 clamp(43px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-.065em;margin:0 0 22px;color:var(--navy)}.hero h1 span{color:var(--blue)}.lead{font-size:17px;color:#5c6981;max-width:620px}.tagline{font-weight:800;color:var(--navy);margin:24px 0}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:0;border-radius:10px;padding:12px 18px;font-size:13px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:8px}.primary{background:var(--blue);color:#fff;box-shadow:0 9px 24px #1765ee2b}.light{background:#fff;border:1px solid #dce4f1;color:var(--navy)}.outline{background:transparent;border:1px solid #cbd7e9;color:var(--navy)}.heroVisual{min-height:390px;display:grid;place-items:center;position:relative}.visualCard{width:min(360px,90%);min-height:340px;border-radius:26px;padding:28px;background:linear-gradient(145deg,#07152f,#17386e);color:#fff;box-shadow:0 28px 70px #10264d35;position:relative;z-index:2;overflow:hidden}.visualCard:after{content:"";position:absolute;width:250px;height:250px;border:1px solid #ffffff2d;border-radius:50%;right:-100px;bottom:-90px}.visualTag{font-size:10px;letter-spacing:.18em;color:#9ebcf7;font-weight:800}.visualInitials{font:800 105px/.95 Manrope,sans-serif;letter-spacing:-.1em;margin:48px 0 20px}.visualInitials span{color:#67a2ff}.visualCard p{color:#d1dcf1}.visualFoot{border-top:1px solid #ffffff30;padding-top:14px;margin-top:25px;font-size:9px;letter-spacing:.14em;color:#a9bee4}.orbit{position:absolute;border:1px solid #a9c4f2;border-radius:50%;width:420px;height:270px;transform:rotate(-25deg)}.orbit.two{width:330px;height:390px;transform:rotate(35deg)}.chip{position:absolute;z-index:3;background:#fff;border:1px solid var(--line);padding:9px 14px;border-radius:10px;font-size:11px;font-weight:800;box-shadow:var(--shadow)}.chip.a{top:36px;left:0}.chip.b{bottom:30px;right:0}
-section.content{padding:84px 0}.white{background:#fff}.sectionHead{margin-bottom:34px}.sectionHead h2,.contact h2{font:800 clamp(32px,4vw,48px)/1.1 Manrope,sans-serif;letter-spacing:-.055em;margin:0;color:var(--navy)}.sub{color:#7a879d;margin:10px 0 0}.aboutGrid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:start}.aboutLead{font:600 23px/1.5 Manrope,sans-serif;margin:0;color:#23324e}.aboutText{color:var(--muted);white-space:pre-line}.infoPills{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pill{padding:7px 12px;border-radius:30px;background:var(--sky);color:#2456a8;font-size:11px;font-weight:800}.profileLayout{display:grid;grid-template-columns:280px 1fr;gap:38px;align-items:start}.profilePhoto{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:22px;background:#e8eef8;border:1px solid var(--line)}.photoPlaceholder{width:100%;aspect-ratio:1/1;border-radius:22px;background:linear-gradient(145deg,#dfeaff,#f4f7fd);display:grid;place-items:center;color:#7891bb;font:800 76px Manrope}.profileName{font:800 30px Manrope,sans-serif;margin:0 0 5px}.profileRole{color:var(--blue);font-weight:800;margin:0 0 17px}.bioDetails{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:24px}.detail{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#fff}.detail small{display:block;color:#8994a7;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}.detail strong{display:block;font-size:13px;margin-top:4px;overflow-wrap:anywhere}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.galleryItem{border-radius:14px;overflow:hidden;background:#e9eef7;border:1px solid var(--line);aspect-ratio:4/3}.galleryItem img{width:100%;height:100%;object-fit:cover;display:block}.projectGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px;min-height:230px}.project.dark{background:var(--navy);color:#fff;border-color:var(--navy)}.project small{font-size:10px;letter-spacing:.13em;font-weight:800;color:#7397d8}.project h3{font:800 17px Manrope,sans-serif;margin:25px 0 9px}.project p{font-size:13px;color:#738097}.project.dark p{color:#c0cde3}.journal{background:#eaf0fb;border-radius:20px;padding:38px 5%;display:flex;justify-content:space-between;align-items:center;gap:25px}.journal h2{font:800 38px Manrope,sans-serif;letter-spacing:-.05em;margin:0}.journal p{color:#68758b;max-width:600px}.stamp{width:112px;height:112px;border:1px solid #a8bce2;border-radius:50%;display:grid;place-content:center;text-align:center;color:var(--blue);font:800 18px/1.2 Manrope;flex-shrink:0;transform:rotate(8deg)}.stamp span{font-size:9px;letter-spacing:.13em;color:#7386aa}
-.contact{display:flex;justify-content:space-between;align-items:center;gap:30px}.contact p{color:var(--muted)}.contactLinks{display:grid;min-width:260px}.contactLinks a{padding:13px 0;border-bottom:1px solid var(--line);font-size:14px;font-weight:800}.contactLinks span{float:right;color:var(--blue)}
-.adminSection{background:#f0f4fb;border-top:1px solid var(--line)}.adminBox{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:var(--shadow)}.adminTop{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-bottom:18px}.adminTop h3{font:800 21px Manrope;margin:0}.status{font-size:11px;color:#6f7d94}.adminGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:800;color:#43516b}.field input,.field textarea,.field select{width:100%;border:1px solid #dce4ef;border-radius:9px;padding:11px 12px;background:#fbfcff;color:var(--ink);outline:none}.field input:focus,.field textarea:focus{border-color:var(--blue)}.field textarea{min-height:105px;resize:vertical}.checkrow{display:flex;align-items:center;gap:9px;font-size:12px;color:#53617a}.adminActions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.notice{font-size:12px;color:var(--blue);min-height:20px;margin:12px 0 0}.notice.error{color:#b13c45}.adminTabs{display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:18px 0;padding-bottom:9px}.adminTab{border:0;background:#f1f4fa;color:#61708a;border-radius:8px;padding:9px 12px;font-size:12px;font-weight:800}.adminTab.active{background:var(--sky);color:var(--blue)}.vaultPanel{margin-top:22px;border:1px solid #dce5f2;border-radius:14px;padding:18px;background:#f9fbff}.vaultFiles{display:grid;gap:10px;margin-top:16px}.vaultFile{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff}.vaultFile strong{display:block;font-size:13px;overflow-wrap:anywhere}.vaultFile small{color:#7c899e;font-size:11px}.vaultActions{display:flex;gap:8px;flex-wrap:wrap}.topLogin{background:var(--blue);color:#fff;padding:10px 14px;border-radius:9px;font-size:12px;font-weight:900;letter-spacing:.04em;white-space:nowrap;box-shadow:0 7px 18px #1765ee2b}.topLogin:hover{background:#0d50c8;color:#fff}.hidden{display:none!important}.footer{background:#fff;border-top:1px solid var(--line);padding:24px 0;color:#8994a7;font-size:11px}.footerRow{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap}.footer .brand{color:var(--navy)}
-@media(max-width:850px){.heroGrid{grid-template-columns:1fr}.heroVisual{min-height:350px}.aboutGrid{gap:30px}.profileLayout{grid-template-columns:220px 1fr}.projectGrid{grid-template-columns:1fr 1fr}}
-@media(max-width:620px){.navrow{height:66px}.menubtn{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;padding:18px 5% 22px;box-shadow:0 15px 25px #10204012;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.hero{padding:58px 0}.hero h1{font-size:45px}.heroVisual{min-height:320px}.visualCard{min-height:290px}.visualInitials{font-size:84px;margin:35px 0 14px}.orbit{width:300px;height:205px}.orbit.two{width:250px;height:300px}.content{padding:65px 0!important}.aboutGrid,.profileLayout{grid-template-columns:1fr}.profilePhoto,.photoPlaceholder{max-width:260px}.bioDetails{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.projectGrid{grid-template-columns:1fr}.journal{padding:27px 22px}.journal h2{font-size:30px}.stamp{width:85px;height:85px;font-size:14px}.contact{display:block}.contactLinks{margin-top:22px}.adminBox{padding:17px}.adminGrid{grid-template-columns:1fr}.field.full{grid-column:auto}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07152c">
+  <meta name="description" content="The official digital portfolio of Ssemakula Martin — student, technology enthusiast and aspiring developer in Uganda. Explore projects, books, learning resources and the coding community.">
+  <meta name="keywords" content="Ssemakula Martin, Uganda, student developer, coding, ICT, portfolio, web development">
+  <meta name="author" content="Ssemakula Martin">
+  <meta property="og:title" content="Ssemakula Martin | Digital Universe">
+  <meta property="og:description" content="Explore the projects, ideas, books and digital work of Ssemakula Martin.">
+  <meta property="og:type" content="website">
+  <title>Ssemakula Martin | Digital Universe</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <style>
+    :root{--bg:#061226;--panel:rgba(13,31,59,.76);--panel2:#0d2140;--line:rgba(151,190,255,.16);--blue:#4da3ff;--cyan:#63e4ef;--gold:#e9c778;--white:#f4f8ff;--muted:#a9bad3;--green:#62d9ae;--shadow:0 22px 70px rgba(0,0,0,.28)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#12376b 0,transparent 34%),radial-gradient(ellipse at 5% 35%,#0b2b4a 0,transparent 30%),var(--bg);color:var(--white);font-family:"DM Sans",sans-serif;line-height:1.65;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:linear-gradient(rgba(140,180,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(140,180,255,.045) 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(to bottom,#000,transparent 85%);z-index:-1}
+    a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,calc(100% - 38px));margin:auto}.topbar{position:sticky;top:0;z-index:50;background:rgba(4,14,30,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;min-width:0}.logo-shell{width:45px;height:45px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#1b4c84,#102342);border:1px solid #5daaff66;box-shadow:0 0 25px #319dff28;position:relative;flex:none}.logo-shell img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .35s}.logo-shell img.ready{opacity:1}.logo-skeleton{position:absolute;inset:0;background:linear-gradient(100deg,#102342 20%,#2d5a89 40%,#102342 60%);background-size:200% 100%;animation:shine 1.3s infinite}.logo-shell.loaded .logo-skeleton{display:none}@keyframes shine{to{background-position:-200% 0}}.brand strong{font:700 15px "Space Grotesk";letter-spacing:.2px;display:block}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.4px;text-transform:uppercase}.navlinks{display:flex;align-items:center;gap:22px;color:#c5d5ec;font-size:13px}.navlinks a:hover{color:var(--cyan)}.nav-actions{display:flex;gap:9px;align-items:center}.btn{border:1px solid #5daaff55;background:linear-gradient(135deg,#1762a8,#16477d);color:white;padding:10px 16px;border-radius:12px;font-weight:700;font-size:13px;box-shadow:0 8px 24px #0877d51a;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.15)}.btn.ghost{background:#ffffff08;border-color:var(--line);box-shadow:none}.btn.gold{background:linear-gradient(135deg,#b58b42,#82602b);border-color:#e9c77866}.menu-btn{display:none;background:transparent;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 11px}
+    .hero{padding:94px 0 78px;position:relative}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid #69b7ff44;background:#2c8ad414;color:#9bd5ff;border-radius:999px;padding:7px 12px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green)}h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.12;margin-top:0}h1{font-size:clamp(42px,6vw,76px);letter-spacing:-3.5px;margin:23px 0 18px}h1 span{background:linear-gradient(100deg,#fff 10%,#8ac9ff 50%,#6ce8ed);background-clip:text;-webkit-background-clip:text;color:transparent}.hero p{font-size:17px;color:#b8c9df;max-width:610px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:35px;color:var(--muted);font-size:12px}.hero-meta b{color:#e7f2ff;display:block;font-size:14px}.orbital{min-height:420px;display:grid;place-items:center;perspective:900px;position:relative}.orbital:before,.orbital:after{content:"";position:absolute;border:1px solid #61b8ff36;border-radius:50%;width:340px;height:340px;transform:rotateX(68deg) rotateZ(-25deg);box-shadow:0 0 45px #269dff12}.orbital:after{width:260px;height:260px;transform:rotateX(68deg) rotateZ(35deg)}.core{width:220px;height:250px;border-radius:34px;border:1px solid #75c7ff66;background:linear-gradient(145deg,#1b4b7a99,#091a34dd);box-shadow:inset 0 1px 1px #ffffff30,0 30px 90px #007bff22;transform:rotateY(-13deg) rotateX(8deg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;position:relative;z-index:2;animation:float 6s ease-in-out infinite}.core .core-icon{font-size:58px;filter:drop-shadow(0 0 20px #51c8ff)}.core strong{font:700 17px "Space Grotesk"}.core small{color:#9db8d5;letter-spacing:2px;font-size:9px}.float-tag{position:absolute;z-index:3;padding:10px 14px;border:1px solid var(--line);border-radius:13px;background:#102744d9;backdrop-filter:blur(12px);font-size:11px;color:#d6eaff;box-shadow:var(--shadow)}.tag-a{top:48px;right:0}.tag-b{bottom:55px;left:0}.tag-c{bottom:15px;right:15px}@keyframes float{50%{transform:translateY(-13px) rotateY(-8deg) rotateX(5deg)}}
+    section{padding:76px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}.kicker{color:var(--cyan);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:700}.section-head h2{font-size:clamp(28px,4vw,42px);margin:8px 0 0;letter-spacing:-1.5px}.section-head p{color:var(--muted);max-width:470px;margin:0;font-size:13px}.glass{background:linear-gradient(145deg,rgba(19,43,76,.8),rgba(9,24,47,.78));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);backdrop-filter:blur(16px)}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px}.profile-card{padding:28px;min-height:290px;display:flex;flex-direction:column;justify-content:space-between}.profile-mark{width:72px;height:72px;border-radius:22px;background:linear-gradient(135deg,#174f86,#0b213d);border:1px solid #6dbbff55;display:grid;place-items:center;font:700 27px "Space Grotesk";color:#a9dcff}.profile-card h3{margin:18px 0 4px;font-size:23px}.muted{color:var(--muted)}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1px solid #79baff30;background:#328ce312;border-radius:99px;padding:6px 10px;color:#b8dfff;font-size:11px}.bio-card{padding:30px}.bio-card h3{font-size:22px}.bio-card p{color:#b7c8df;font-size:14px}.info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}.info{padding:13px;border-radius:13px;background:#ffffff06;border:1px solid #ffffff0d}.info small{display:block;color:#8da7c5;font-size:10px;text-transform:uppercase;letter-spacing:1px}.info b{font-size:13px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{padding:22px;min-height:205px;transition:.25s}.feature:hover{transform:translateY(-5px);border-color:#63baff66}.feature-icon{width:44px;height:44px;border-radius:14px;background:#2e91db20;border:1px solid #5bb5ff3b;display:grid;place-items:center;font-size:21px;margin-bottom:18px}.feature h3{font-size:18px;margin-bottom:8px}.feature p{font-size:12px;color:var(--muted);margin:0}.project-card{padding:22px;min-height:185px;display:flex;flex-direction:column}.project-card .project-top{display:flex;justify-content:space-between;align-items:center}.project-card h3{margin:18px 0 7px;font-size:18px}.project-card p{color:var(--muted);font-size:12px;margin:0 0 15px}.project-card a{margin-top:auto;color:#8ed3ff;font-size:12px;font-weight:700}.community{display:grid;grid-template-columns:1fr .85fr;gap:20px}.community-main{padding:28px}.community-main h3{font-size:25px}.community-main p{color:var(--muted);font-size:13px}.community-side{padding:25px}.community-side h3{font-size:18px}.community-side ul{padding-left:18px;color:#b9cbe2;font-size:13px}.community-side li{margin:10px 0}.status{display:inline-flex;align-items:center;gap:7px;color:#8ce5c2;font-size:11px}.status:before{content:"";width:7px;height:7px;border-radius:50%;background:#62d9ae}
+    .cta{padding:34px;display:flex;justify-content:space-between;align-items:center;gap:25px;background:radial-gradient(circle at 90% 0,#1b5990 0,transparent 45%),linear-gradient(120deg,#102e53,#0b1d39)}.cta h2{font-size:28px;margin:0 0 8px}.cta p{color:#b8c9df;margin:0;font-size:13px}.footer{padding:35px 0 45px;border-top:1px solid var(--line);color:#91a7c2;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer a{color:#c8e4ff}
+    .modal{position:fixed;inset:0;z-index:100;background:#020916c9;backdrop-filter:blur(12px);display:none;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modal-box{width:min(470px,100%);max-height:90vh;overflow:auto;padding:27px;position:relative}.modal-head{display:flex;justify-content:space-between;align-items:center}.modal-head h2{margin:0;font-size:23px}.close{background:#ffffff0c;border:1px solid var(--line);color:white;border-radius:9px;padding:6px 11px}.tabs{display:flex;gap:8px;margin:20px 0}.tab{flex:1;padding:9px;border-radius:10px;background:#ffffff08;border:1px solid var(--line);color:#b9cbe2}.tab.active{background:#1762a8;color:white;border-color:#58b4ff}.field{margin:12px 0}.field label{display:block;font-size:11px;color:#a9bfd9;margin-bottom:6px}.field input,.field textarea,.field select{width:100%;padding:12px 13px;border-radius:11px;border:1px solid #759bc533;background:#07172e;color:white;outline:none}.field input:focus,.field textarea:focus{border-color:#58b4ff}.field textarea{min-height:85px;resize:vertical}.form-note{font-size:11px;color:#8fa8c5}.message{font-size:12px;margin:12px 0;padding:10px 12px;border-radius:10px;display:none}.message.show{display:block}.message.error{background:#9b303022;border:1px solid #ff777755;color:#ffb1b1}.message.ok{background:#167a5622;border:1px solid #5de2aa55;color:#a7f3d0}.member-panel{display:none;margin-top:16px;padding:14px;border-radius:12px;background:#ffffff08;border:1px solid var(--line)}.member-panel.show{display:block}.member-panel strong{display:block}.member-panel small{color:var(--muted)}
+    @media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#081a33;padding:18px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-btn{display:block}.nav-actions .ghost{display:none}.hero-grid{grid-template-columns:1fr;gap:15px}.hero{padding-top:65px}.orbital{min-height:320px}.orbital:before{width:280px;height:280px}.orbital:after{width:220px;height:220px}.about-grid,.community{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.section-head{align-items:start;flex-direction:column}.tag-a{right:5%}}
+    @media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.brand strong{font-size:13px}.brand small{font-size:8px}.nav{height:68px}.navlinks{top:68px}.nav-actions .btn{padding:9px 11px;font-size:11px}.hero{padding:55px 0 45px}h1{letter-spacing:-2px}.hero p{font-size:14px}.orbital{min-height:280px}.core{width:180px;height:210px}.float-tag{font-size:9px;padding:8px 10px}.cards{grid-template-columns:1fr}.info-grid{grid-template-columns:1fr}.profile-card,.bio-card,.community-main,.community-side{padding:22px}.cta{padding:25px;display:block}.cta .btn{margin-top:18px}section{padding:55px 0}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+  </style>
 </head>
 <body>
-<header class="topbar"><div class="wrap navrow">
-<a class="brand" href="#home"><span class="brandmark">SM</span><span id="brandName">Ssemakula Martin</span></a>
-<a class="topLogin" href="#admin">PRIVATE LOGIN ↗</a><button class="menubtn" id="menuBtn" aria-label="Open menu">☰</button>
-<nav class="navlinks" id="navLinks"><a href="#about">About</a><a href="#profile">Biography</a><a href="#gallery">Photos</a><a href="#projects">Projects</a><a href="#journal">Journal</a><a href="#contact">Contact</a></nav>
-</div></header>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Ssemakula Martin home">
+      <span class="logo-shell" id="logoShell"><span class="logo-skeleton"></span><img id="siteLogo" src="logo.jpg" alt="Ssemakula Martin logo"></span>
+      <span><strong>SSEMAKULA MARTIN</strong><small>Digital Universe · Uganda</small></span>
+    </a>
+    <nav class="navlinks" id="navLinks">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#workspace">Workspace</a><a href="#community">Community</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions"><button class="btn ghost" id="loginTop">Member login</button><button class="btn" id="joinTop">Join community</button><button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button></div>
+  </div>
+</header>
 <main>
-<section class="hero"><div class="wrap heroGrid">
-<div><p class="eyebrow">PERSONAL WEBSITE · UGANDA</p><h1 id="heroTitle">Curious mind.<br><span>Practical ideas.</span><br>Useful technology.</h1><p class="lead" id="heroIntro">Welcome to my official website — a place to share my biography, interests, photographs, projects and learning journey.</p><p class="tagline" id="heroTagline">Learn. Practise. Create. Innovate.</p><div class="actions"><a class="btn primary" href="#profile">View my biography ↓</a><a class="btn light" href="#projects">Explore projects</a></div></div>
-<div class="heroVisual"><div class="orbit"></div><div class="orbit two"></div><div class="visualCard"><div class="visualTag">LEARN · BUILD · SHARE</div><div class="visualInitials" id="heroInitials">SM<span>.</span></div><p id="heroCardText">Ideas become better<br>when we put them to work.</p><div class="visualFoot">PERSONAL WEBSITE · EST. 2026</div></div><div class="chip a">My story</div><div class="chip b">My projects ↗</div></div>
-</div></section>
-<section class="content adminSection" id="admin"><div class="wrap"><div class="sectionHead"><p class="eyebrow">OWNER CONTROL PANEL</p><h2>Private owner access.</h2><p class="sub">Sign in to manage your website and access your private document vault. The vault is not part of your public profile.</p></div>
-<div class="adminBox">
-<div id="loginPanel"><div class="adminTop"><h3>Secure private login</h3><span class="status">Secure account access</span></div><p class="sub">This private area is reserved for your authorised owner account. There is no public registration.</p><form id="loginForm" class="adminGrid"><div class="field"><label for="loginEmail">Owner email</label><input id="loginEmail" type="email" autocomplete="username" required></div><div class="field"><label for="loginPassword">Password</label><input id="loginPassword" type="password" autocomplete="current-password" required></div><div class="field full"><button class="btn primary" type="submit">Unlock private area</button></div></form><p class="notice" id="loginNotice" role="status"></p></div>
-<div id="editorPanel" class="hidden"><div class="adminTop"><div><h3>Website editor</h3><span class="status" id="ownerEmail"></span></div><button class="btn outline" id="signOutBtn" type="button">Sign out</button></div>
-<div class="adminTabs"><button class="adminTab active" data-pane="basicPane">Basic details</button><button class="adminTab" data-pane="bioPane">Biography</button><button class="adminTab" data-pane="photoPane">Pictures</button><button class="adminTab" data-pane="projectsPane">Projects</button><button class="adminTab" data-pane="contactPane">Contact</button><button class="adminTab" data-pane="vaultPane">Private file vault</button></div>
-<form id="profileForm">
-<div id="basicPane" class="editorPane"><div class="adminGrid">
-<div class="field"><label for="fName">Full name</label><input id="fName" maxlength="100" placeholder="Your full name"></div>
-<div class="field"><label for="fRole">Headline / role</label><input id="fRole" maxlength="140" placeholder="Student · Creator · Developer"></div>
-<div class="field full"><label for="fIntro">Homepage introduction</label><textarea id="fIntro" maxlength="600"></textarea></div>
-<div class="field"><label for="fTagline">Tagline</label><input id="fTagline" maxlength="140"></div>
-<div class="field"><label for="fLocation">Location (optional)</label><input id="fLocation" maxlength="100" placeholder="Country or general area only"></div>
-<div class="field full"><label for="fCardText">Homepage card text</label><input id="fCardText" maxlength="140"></div>
-</div></div>
-<div id="bioPane" class="editorPane hidden"><div class="adminGrid">
-<div class="field full"><label for="fAboutLead">About me — main statement</label><textarea id="fAboutLead" maxlength="500"></textarea></div>
-<div class="field full"><label for="fAboutText">About me — details</label><textarea id="fAboutText" maxlength="2500"></textarea></div>
-<div class="field full"><label for="fBio">Full biography</label><textarea id="fBio" maxlength="3000" placeholder="Write the biography you want visitors to read."></textarea></div>
-<div class="field"><label for="fSchool">School / institution (optional)</label><input id="fSchool" maxlength="150"></div>
-<div class="field"><label for="fInterests">Interests (comma separated)</label><input id="fInterests" maxlength="300" placeholder="Technology, reading, design"></div>
-<div class="field"><label for="fSkills">Skills (comma separated)</label><input id="fSkills" maxlength="300"></div>
-<div class="field"><label for="fAchievements">Achievements (optional)</label><input id="fAchievements" maxlength="500"></div>
-</div><p class="sub">Only add details you are comfortable making public. Do not publish your home address, private phone numbers, passwords, PINs or identity documents.</p></div>
-<div id="photoPane" class="editorPane hidden"><div class="adminGrid">
-<div class="field full"><label for="fAvatar">Profile photograph</label><input id="fAvatar" type="file" accept="image/jpeg,image/png,image/webp"><small class="status">JPG, PNG or WEBP; maximum 5 MB.</small><div id="currentAvatar" class="status"></div></div>
-<div class="field full"><label for="fGallery">Add gallery photographs</label><input id="fGallery" type="file" accept="image/jpeg,image/png,image/webp" multiple><small class="status">You can select several pictures. Each must be 5 MB or less.</small></div>
-<div class="field full"><div id="ownerGallery" class="gallery"></div></div>
-</div></div>
-<div id="projectsPane" class="editorPane hidden"><div class="field full"><label for="fProjects">Projects (one per line: Title | Description | Category)</label><textarea id="fProjects" rows="8" placeholder="MARTIN ICT LEARNING HUB | A digital learning platform | LEARNING PLATFORM"></textarea></div></div>
-<div id="contactPane" class="editorPane hidden"><div class="adminGrid">
-<div class="field"><label for="fEmail">Public contact email (optional)</label><input id="fEmail" type="email" maxlength="160"></div>
-<div class="field"><label for="fGithub">GitHub profile URL (optional)</label><input id="fGithub" type="url" placeholder="https://github.com/username"></div>
-<div class="field"><label for="fWebsite">Other public website (optional)</label><input id="fWebsite" type="url" placeholder="https://example.com"></div>
-<div class="field"><label for="fJournal">Journal introduction</label><input id="fJournal" maxlength="400"></div>
-<div class="field full"><label for="fContactText">Contact section text</label><textarea id="fContactText" maxlength="500"></textarea></div>
-</div></div>
-<div id="vaultPane" class="editorPane hidden"><div class="vaultPanel">
- <div class="adminTop"><div><h3>Private document vault</h3><span class="status">Owner-only storage · not publicly visible</span></div></div>
- <p class="sub">Store useful documents and copies you may need to retrieve later. Files are kept in a private storage bucket and only your authorised account can list, download or delete them. Maximum 20 MB per file.</p>
- <div class="adminGrid"><div class="field full"><label for="vaultUpload">Upload files</label><input id="vaultUpload" type="file" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.csv,.jpg,.jpeg,.png,.webp,.heic,.mp3,.m4a,.wav,.mp4,.mov"><small class="status">Documents, photos, audio and video. Avoid uploading passwords, PINs, OTPs or files containing information you do not need stored online.</small></div>
- <div class="field full"><button class="btn primary" type="button" id="vaultUploadBtn">Upload to private vault</button><p class="notice" id="vaultNotice" role="status"></p></div></div>
- <div class="adminTop" style="margin-top:22px"><h3>My saved files</h3><button class="btn light" type="button" id="vaultRefreshBtn">Refresh list</button></div>
- <div id="vaultFiles" class="vaultFiles"><p class="sub">Sign in to view your saved files.</p></div>
- </div></div>
-<div class="adminActions"><button class="btn primary" type="submit" id="saveBtn">Save and publish changes</button><button class="btn light" type="button" id="reloadBtn">Reload saved details</button></div>
-<p class="notice" id="saveNotice" role="status"></p></form>
-</div></div></div></section>
-<section class="content white" id="about"><div class="wrap"><div class="sectionHead"><p class="eyebrow">01 / ABOUT</p><h2>Welcome to my space.</h2></div><div class="aboutGrid"><p class="aboutLead" id="aboutLead">I am a student who enjoys learning, technology, creativity and finding practical ways to solve everyday problems.</p><div><p class="aboutText" id="aboutText">This website is where I share who I am, what I am learning, the projects I am working on and the ideas I hope to develop.</p><div class="infoPills" id="interestPills"><span class="pill">Technology</span><span class="pill">Learning</span><span class="pill">Creativity</span></div></div></div></div></section>
-<section class="content" id="profile"><div class="wrap"><div class="sectionHead"><p class="eyebrow">02 / BIOGRAPHY</p><h2>My profile.</h2><p class="sub">Public information you choose to share.</p></div><div class="profileLayout"><div id="profilePhotoArea"><div class="photoPlaceholder" id="photoPlaceholder">SM</div></div><div><h3 class="profileName" id="profileName">Ssemakula Martin</h3><p class="profileRole" id="profileRole">Student · Technology enthusiast</p><p class="aboutText" id="profileBio">I am building my skills through learning, practice and personal projects.</p><div class="bioDetails" id="bioDetails"></div></div></div></div></section>
-<section class="content white" id="gallery"><div class="wrap"><div class="sectionHead"><p class="eyebrow">03 / PHOTOGRAPHS</p><h2>Photo gallery.</h2><p class="sub">A selection of pictures I have chosen to share.</p></div><div class="gallery" id="galleryGrid"><p class="sub">Photos will appear here when added by the website owner.</p></div></div></section>
-<section class="content" id="projects"><div class="wrap"><div class="sectionHead"><p class="eyebrow">04 / PROJECTS</p><h2>Things I am building.</h2><p class="sub">My work, experiments and ideas.</p></div><div class="projectGrid" id="projectGrid"><article class="project dark"><small>01 · LEARNING PLATFORM</small><h3>MARTIN ICT LEARNING HUB</h3><p>A digital learning project for lessons, materials and learner communication.</p></article><article class="project"><small>02 · PERSONAL WEBSITE</small><h3>My digital home</h3><p>A place for my biography, photographs and learning journey.</p></article><article class="project"><small>03 · FUTURE IDEAS</small><h3>More experiments</h3><p>New projects will be added as I learn and create.</p></article></div></div></section>
-<section class="content white" id="journal"><div class="wrap"><div class="journal"><div><p class="eyebrow">05 / JOURNAL</p><h2>Learning in public.</h2><p id="journalText">Project updates, short notes and lessons learned will be shared here as this website grows.</p></div><div class="stamp">IDEAS<br><span>IN PROGRESS</span></div></div></div></section>
-<section class="content" id="contact"><div class="wrap contact"><div><p class="eyebrow">06 / CONTACT</p><h2>Let’s connect.</h2><p id="contactText">For project discussions, collaboration or feedback, contact me through the details I have chosen to publish.</p></div><div class="contactLinks" id="contactLinks"><a href="mailto:ssemakulamartin34@gmail.com">Email <span>↗</span></a><a href="https://github.com/ssemakula256" target="_blank" rel="noopener">GitHub <span>↗</span></a></div></div></section>
+  <section class="hero" id="home"><div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> Personal portfolio · Technology · Innovation</div>
+      <h1>Welcome to my<br><span>Digital Universe.</span></h1>
+      <p>I am <strong>Ssemakula Martin</strong> — a student, technology enthusiast and aspiring developer in Uganda. This is my digital home for learning, building, sharing ideas and exploring the future of technology.</p>
+      <div class="hero-buttons"><a class="btn" href="#projects">Explore my work ↗</a><button class="btn ghost" id="loginHero">Enter member space</button></div>
+      <div class="hero-meta"><div><b>Uganda</b>Based in East Africa</div><div><b>Learn · Practise</b>Create · Innovate</div><div><b>Digital portfolio</b>Personal projects</div></div>
+    </div>
+    <div class="orbital" aria-label="Decorative 3D technology illustration"><div class="core"><div class="core-icon">⌘</div><strong>CREATE / BUILD</strong><small>IDEAS INTO REALITY</small></div><div class="float-tag tag-a">✦ Web Development</div><div class="float-tag tag-b">◈ Digital Workspace</div><div class="float-tag tag-c">◎ Innovation</div></div>
+  </div></section>
 
+  <section id="about"><div class="wrap"><div class="section-head"><div><div class="kicker">01 / About me</div><h2>The person behind the projects.</h2></div><p>A growing journey in education, technology and creativity. This profile can be expanded with your confirmed biodata and achievements.</p></div>
+    <div class="about-grid"><article class="glass profile-card"><div><div class="profile-mark">SM</div><h3>Ssemakula Martin</h3><div class="muted">Student · Technology enthusiast · Aspiring developer</div></div><div class="chips"><span class="chip">Uganda</span><span class="chip">ICT</span><span class="chip">Learning</span><span class="chip">Innovation</span></div></article>
+      <article class="glass bio-card"><div class="kicker">My biography</div><h3>Learning today. Building tomorrow.</h3><p>I am passionate about information and communication technology, programming and creating useful digital experiences. I enjoy learning how websites and applications work, experimenting with ideas and developing projects that can help people learn, communicate and work more effectively.</p><p>This portfolio is a record of my journey: the projects I create, the books and resources I share, and the skills I continue to develop.</p><div class="info-grid"><div class="info"><small>Full name</small><b>Ssemakula Martin</b></div><div class="info"><small>Country</small><b>Uganda</b></div><div class="info"><small>Education</small><b>Student</b></div><div class="info"><small>Interests</small><b>ICT · Coding · Innovation</b></div></div></article>
+    </div>
+  </div></section>
 
+  <section id="projects"><div class="wrap"><div class="section-head"><div><div class="kicker">02 / Selected work</div><h2>Projects and creations.</h2></div><p>A growing collection of websites, learning initiatives and creative work. Replace or add project links as they become ready.</p></div>
+    <div class="cards">
+      <article class="glass project-card"><div class="project-top"><span class="chip">Education technology</span><span>◈</span></div><h3>MARTIN ICT LEARNING HUB</h3><p>A digital learning platform concept for lessons, learning materials and student interaction.</p><a href="https://ssemakula256.github.io/martin-ict-learning-hub/" target="_blank" rel="noopener">Visit project ↗</a></article>
+      <article class="glass project-card"><div class="project-top"><span class="chip">Personal platform</span><span>⌘</span></div><h3>Personal Digital Vault</h3><p>A developing home for personal information, digital resources and organised work.</p><a href="https://ssemakula256.github.io/ssemakula-martin/" target="_blank" rel="noopener">Current website ↗</a></article>
+      <article class="glass project-card"><div class="project-top"><span class="chip">Books & publishing</span><span>▤</span></div><h3>Learning publications</h3><p>Educational revision materials and books created to support learning and practice.</p><a href="#library">Explore library ↓</a></article>
+    </div>
+  </div></section>
+
+  <section id="workspace"><div class="wrap"><div class="section-head"><div><div class="kicker">03 / Digital workspace</div><h2>One home for digital work.</h2></div><p>The workspace is planned as a secure online desktop. Sign in to access member features as they are connected.</p></div>
+    <div class="cards">
+      <article class="glass feature"><div class="feature-icon">▣</div><h3>My cloud desktop</h3><p>Organise projects, folders and documents in a personal online workspace.</p></article>
+      <article class="glass feature"><div class="feature-icon">▤</div><h3>Digital library</h3><p>Keep books, PDFs, learning materials and useful references together.</p></article>
+      <article class="glass feature"><div class="feature-icon">✧</div><h3>AI learning corner</h3><p>A future AI-assisted area for coding guidance, research and learning support.</p></article>
+    </div>
+  </div></section>
+
+  <section id="library"><div class="wrap"><div class="section-head"><div><div class="kicker">04 / Library</div><h2>Books, media and resources.</h2></div><p>Publication and media shelves will be populated from the private administrator workspace in a later connection phase.</p></div>
+    <div class="cards"><article class="glass feature"><div class="feature-icon">📚</div><h3>Books & publications</h3><p>Educational books, revision materials and original publications.</p></article><article class="glass feature"><div class="feature-icon">▧</div><h3>Images & gallery</h3><p>Selected photographs, design work and project screenshots.</p></article><article class="glass feature"><div class="feature-icon">▶</div><h3>Videos</h3><p>Project demonstrations, tutorials and other video work.</p></article></div>
+  </div></section>
+
+  <section id="community"><div class="wrap"><div class="section-head"><div><div class="kicker">05 / Coding community</div><h2>Connect. Learn. Build together.</h2></div><p>An open community for people interested in coding, ICT and technology learning.</p></div>
+    <div class="community"><article class="glass community-main"><div class="status">Community registration is open</div><h3>Bring your curiosity. Grow your skills.</h3><p>Create a member account with your name, school and interests. The community will grow into a space for group discussions, coding questions, project sharing and learning together.</p><button class="btn" id="joinCommunity">Create a community account ↗</button><div class="member-panel" id="memberPanel"><strong id="memberName">Member space</strong><small id="memberEmail"></small><p id="memberRole" class="muted"></p><button class="btn ghost" id="logoutBtn">Sign out</button></div></article>
+      <aside class="glass community-side"><h3>Community principles</h3><ul><li>Respect every member and their ideas.</li><li>Share knowledge and learn responsibly.</li><li>Keep discussions constructive and relevant.</li><li>Protect personal information and account security.</li></ul><p class="form-note">Group chat and member directory will be activated after the database tables and access policies are configured.</p></aside>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap"><div class="glass cta"><div><div class="kicker">06 / Get in touch</div><h2>Have an idea or a project?</h2><p>Reach out to discuss technology, learning, collaboration or my work.</p></div><a class="btn gold" href="mailto:ssemakulamartin34@gmail.com">Contact Martin ↗</a></div></div></section>
 </main>
-<footer class="footer"><div class="wrap footerRow"><a class="brand" href="#home"><span class="brandmark">SM</span><span id="footerName">Ssemakula Martin</span></a><span>© <span id="year"></span> · Learn. Practise. Create. Innovate.</span><a href="#home">Back to top ↑</a></div></footer>
-<script>
-/* PUBLIC SUPABASE CLIENT SETTINGS. A publishable/anon key is designed for browser use.
-   Never place a service_role or secret key in this file. */
-window.SUPABASE_URL = "https://jrvxfhvblqyhstvslodx.supabase.co";
-window.SUPABASE_PUBLISHABLE_KEY = "sb_publishable_CTM_TZwTXyTv6FA80WZyvA_Jh_pHCtn";
-</script>
+<footer class="footer"><div class="wrap footer-row"><div>© <span id="year"></span> Ssemakula Martin. All rights reserved.</div><div>Made in Uganda · <a href="#home">Back to top ↑</a></div></div></footer>
+
+<div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle"><div class="glass modal-box">
+  <div class="modal-head"><h2 id="authTitle">Member access</h2><button class="close" id="closeModal" aria-label="Close">✕</button></div>
+  <div class="tabs"><button class="tab active" data-mode="signin">Sign in</button><button class="tab" data-mode="signup">Create account</button></div>
+  <div id="authMessage" class="message"></div>
+  <form id="authForm">
+    <div id="signupFields" hidden>
+      <div class="field"><label for="fullName">Full name</label><input id="fullName" autocomplete="name" placeholder="Your full name"></div>
+      <div class="field"><label for="school">School / institution</label><input id="school" placeholder="Your school or institution"></div>
+      <div class="field"><label for="interests">Coding and technology interests</label><input id="interests" placeholder="e.g. HTML, Python, robotics"></div>
+    </div>
+    <div class="field"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" required placeholder="name@example.com"></div>
+    <div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" minlength="8" required placeholder="At least 8 characters"></div>
+    <button class="btn" style="width:100%;margin-top:8px" id="authSubmit" type="submit">Sign in</button>
+  </form>
+  <p class="form-note">Community registration is open. Administrator privileges are granted separately by an authorised administrator; choosing a role during registration never grants admin access.</p>
+</div></div>
+
 <script>
 (() => {
-"use strict";
-const $ = id => document.getElementById(id);
-$("year").textContent = new Date().getFullYear();
-$("menuBtn").addEventListener("click", () => $("navLinks").classList.toggle("open"));
-document.querySelectorAll("#navLinks a").forEach(a => a.addEventListener("click", () => $("navLinks").classList.remove("open")));
-const DEFAULTS = {
- full_name:"Ssemakula Martin", role:"Student · Technology enthusiast",
- intro:"Welcome to my official website — a place to share my biography, interests, photographs, projects and learning journey.",
- tagline:"Learn. Practise. Create. Innovate.", location:"", card_text:"Ideas become better when we put them to work.",
- about_lead:"I am a student who enjoys learning, technology, creativity and finding practical ways to solve everyday problems.",
- about_text:"This website is where I share who I am, what I am learning, the projects I am working on and the ideas I hope to develop.",
- biography:"I am building my skills through learning, practice and personal projects.",
- school:"Archbishop Kiwanuka", interests:["Technology","Learning","Creativity"], skills:[], achievements:"",
- avatar_url:"", projects:[
-  {title:"MARTIN ICT LEARNING HUB",description:"A digital learning project for lessons, materials and learner communication.",category:"LEARNING PLATFORM"},
-  {title:"My digital home",description:"A place for my biography, photographs and learning journey.",category:"PERSONAL WEBSITE"},
-  {title:"More experiments",description:"New projects will be added as I learn and create.",category:"FUTURE IDEAS"}
- ],
- public_email:"", github_url:"https://github.com/ssemakula256", website_url:"",
- journal_text:"Project updates, short notes and lessons learned will be shared here as this website grows.",
- contact_text:"For project discussions, collaboration or feedback, contact me through the details I have chosen to publish."
-};
-let db=null, currentUser=null, profile={...DEFAULTS}, gallery=[];
-const setNotice=(id,text,error=false)=>{const el=$(id);el.textContent=text||"";el.classList.toggle("error",!!error);};
-const safeUrl=value=>{try{const u=new URL(value);return ["https:","http:"].includes(u.protocol)?u.href:"";}catch{return "";}};
-const initials=name=>(name||"SM").trim().split(/\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();
-function renderProfile(p){
- profile={...DEFAULTS,...(p||{})};
- $("brandName").textContent=profile.full_name;$("footerName").textContent=profile.full_name;
- $("heroIntro").textContent=profile.intro;$("heroTagline").textContent=profile.tagline;
- $("heroInitials").innerHTML=initials(profile.full_name)+'<span>.</span>';
- $("heroCardText").textContent=profile.card_text;
- $("aboutLead").textContent=profile.about_lead;$("aboutText").textContent=profile.about_text;
- $("profileName").textContent=profile.full_name;$("profileRole").textContent=profile.role;
- $("profileBio").textContent=profile.biography;
- $("interestPills").replaceChildren();
- [...(profile.interests||[]),...(profile.skills||[])].filter(Boolean).slice(0,14).forEach(t=>{const s=document.createElement("span");s.className="pill";s.textContent=t;$("interestPills").append(s);});
- const details=[["School / institution",profile.school],["Location",profile.location],["Achievements",profile.achievements]];
- $("bioDetails").replaceChildren();details.filter(x=>x[1]).forEach(([label,value])=>{const d=document.createElement("div");d.className="detail";const sm=document.createElement("small");sm.textContent=label;const st=document.createElement("strong");st.textContent=value;d.append(sm,st);$("bioDetails").append(d);});
- $("profilePhotoArea").replaceChildren();
- if(profile.avatar_url){const img=document.createElement("img");img.className="profilePhoto";img.alt="Profile photograph";img.src=profile.avatar_url;$("profilePhotoArea").append(img);}
- else{const ph=document.createElement("div");ph.className="photoPlaceholder";ph.textContent=initials(profile.full_name);$("profilePhotoArea").append(ph);}
- $("projectGrid").replaceChildren();
- (profile.projects||[]).forEach((pr,i)=>{const a=document.createElement("article");a.className="project"+(i===0?" dark":"");const small=document.createElement("small");small.textContent=String(i+1).padStart(2,"0")+" · "+(pr.category||"PROJECT");const h=document.createElement("h3");h.textContent=pr.title||"Project";const p=document.createElement("p");p.textContent=pr.description||"";a.append(small,h,p);$("projectGrid").append(a);});
- $("journalText").textContent=profile.journal_text;$("contactText").textContent=profile.contact_text;
- $("contactLinks").replaceChildren();
- const links=[];if(profile.public_email)links.push(["Email","mailto:"+profile.public_email]);if(profile.github_url)links.push(["GitHub",safeUrl(profile.github_url)]);if(profile.website_url)links.push(["Website",safeUrl(profile.website_url)]);
- links.filter(x=>x[1]).forEach(([label,url])=>{const a=document.createElement("a");a.href=url;a.textContent=label+" ";const s=document.createElement("span");s.textContent="↗";a.append(s);if(url.startsWith("http")){a.target="_blank";a.rel="noopener noreferrer";}$("contactLinks").append(a);});
- if(!links.length){const p=document.createElement("p");p.className="sub";p.textContent="Contact links have not been published."; $("contactLinks").append(p);}
-}
-function renderGallery(items){gallery=items||[];$("galleryGrid").replaceChildren();if(!gallery.length){const p=document.createElement("p");p.className="sub";p.textContent="Photos will appear here when added by the website owner.";$("galleryGrid").append(p);return;}
- gallery.forEach(item=>{const box=document.createElement("div");box.className="galleryItem";const img=document.createElement("img");img.loading="lazy";img.alt=item.caption||"Gallery photograph";img.src=item.public_url;box.append(img);$("galleryGrid").append(box);});}
-function configReady(){return window.supabase&&window.SUPABASE_URL&&window.SUPABASE_PUBLISHABLE_KEY;}
-if(!configReady()){setNotice("loginNotice","Supabase client did not load. Check your internet connection and Supabase settings.",true);return;}
-db=window.supabase.createClient(window.SUPABASE_URL,window.SUPABASE_PUBLISHABLE_KEY);
-async function loadPublic(){
- const [p,g]=await Promise.all([
-  db.from("site_profile").select("*").eq("id",1).maybeSingle(),
-  db.from("site_gallery").select("id,caption,public_url,created_at").eq("is_visible",true).order("created_at",{ascending:false})
- ]);
- if(p.error){console.error(p.error);setNotice("loginNotice","Profile database is not set up yet. Run the supplied setup SQL in your personal Supabase project.",true);}
- else if(p.data)renderProfile(p.data);
- if(g.error){console.error(g.error);renderGallery([]);}else renderGallery(g.data||[]);
-}
-function fillEditor(p){
- const v={...DEFAULTS,...p};
- const map={fName:"full_name",fRole:"role",fIntro:"intro",fTagline:"tagline",fLocation:"location",fCardText:"card_text",fAboutLead:"about_lead",fAboutText:"about_text",fBio:"biography",fSchool:"school",fAchievements:"achievements",fEmail:"public_email",fGithub:"github_url",fWebsite:"website_url",fJournal:"journal_text",fContactText:"contact_text"};
- Object.entries(map).forEach(([id,key])=>$(id).value=v[key]||"");
- $("fInterests").value=(v.interests||[]).join(", ");$("fSkills").value=(v.skills||[]).join(", ");
- $("fProjects").value=(v.projects||[]).map(x=>[x.title,x.description,x.category].join(" | ")).join("\n");
- $("currentAvatar").textContent=v.avatar_url?"A profile photo is currently published. Upload a new one to replace it.":"No profile photo uploaded yet.";
-}
-async function loadEditor(){
- const {data,error}=await db.from("site_profile").select("*").eq("id",1).maybeSingle();
- if(error){setNotice("saveNotice",error.message,true);return;}
- fillEditor(data||DEFAULTS);await loadOwnerGallery();
-}
-async function loadOwnerGallery(){
- const {data,error}=await db.from("site_gallery").select("*").order("created_at",{ascending:false});
- if(error){setNotice("saveNotice",error.message,true);return;}
- $("ownerGallery").replaceChildren();
- (data||[]).forEach(item=>{const wrap=document.createElement("div");wrap.className="galleryItem";wrap.style.position="relative";const img=document.createElement("img");img.src=item.public_url;img.alt=item.caption||"Gallery photo";const del=document.createElement("button");del.type="button";del.textContent="Remove";del.className="btn light";del.style.position="absolute";del.style.bottom="8px";del.style.left="8px";del.style.padding="7px 10px";del.addEventListener("click",()=>deleteGalleryItem(item));wrap.append(img,del);$("ownerGallery").append(wrap);});
-}
-async function refreshAuth(){
- const {data}=await db.auth.getSession();currentUser=data.session?.user||null;
- $("loginPanel").classList.toggle("hidden",!!currentUser);$("editorPanel").classList.toggle("hidden",!currentUser);
- if(currentUser){$("ownerEmail").textContent=currentUser.email||"Owner account";await loadEditor();await loadVault();}
-}
-$("loginForm").addEventListener("submit",async e=>{e.preventDefault();setNotice("loginNotice","Signing in…");const {error}=await db.auth.signInWithPassword({email:$("loginEmail").value.trim(),password:$("loginPassword").value});if(error){setNotice("loginNotice",error.message,true);return;}setNotice("loginNotice","Signed in.");await refreshAuth();});
-async function loadVault(){
- const area=$("vaultFiles");area.replaceChildren();
- const {data,error}=await db.from("private_vault_files").select("id,file_name,mime_type,file_size,created_at,storage_path").order("created_at",{ascending:false});
- if(error){setNotice("vaultNotice",error.message,true);return;}
- if(!data||!data.length){const p=document.createElement("p");p.className="sub";p.textContent="No files saved yet. Upload a document to start your private vault.";area.append(p);return;}
- data.forEach(item=>{
-  const row=document.createElement("div");row.className="vaultFile";const info=document.createElement("div");const name=document.createElement("strong");name.textContent=item.file_name;const meta=document.createElement("small");meta.textContent=(item.mime_type||"File")+" · "+formatBytes(item.file_size)+" · "+new Date(item.created_at).toLocaleDateString();info.append(name,meta);
-  const actions=document.createElement("div");actions.className="vaultActions";const dl=document.createElement("button");dl.className="btn light";dl.type="button";dl.textContent="Download";dl.addEventListener("click",()=>downloadVaultFile(item));const del=document.createElement("button");del.className="btn outline";del.type="button";del.textContent="Delete";del.addEventListener("click",()=>deleteVaultFile(item));actions.append(dl,del);row.append(info,actions);area.append(row);
- });
-}
-function formatBytes(bytes){if(!bytes)return "0 B";const units=["B","KB","MB","GB"];let n=bytes,i=0;while(n>=1024&&i<units.length-1){n/=1024;i++;}return n.toFixed(i?1:0)+" "+units[i];}
-async function uploadVaultFiles(){
- if(!currentUser){setNotice("vaultNotice","Sign in to use the private vault.",true);return;}
- const files=[...$("vaultUpload").files];if(!files.length){setNotice("vaultNotice","Choose one or more files first.",true);return;}
- const btn=$("vaultUploadBtn");btn.disabled=true;btn.textContent="Uploading…";setNotice("vaultNotice","Uploading files securely…");
- try{
-  for(const file of files){
-   if(file.size>20*1024*1024)throw new Error(file.name+" is larger than 20 MB.");
-   const ext=(file.name.split(".").pop()||"file").toLowerCase();const safeName=file.name.replace(/[^a-zA-Z0-9._-]/g,"_").slice(0,120);const path=currentUser.id+"/"+crypto.randomUUID()+"-"+safeName;
-   const up=await db.storage.from("private-vault").upload(path,file,{contentType:file.type||"application/octet-stream",upsert:false});if(up.error)throw up.error;
-   const ins=await db.from("private_vault_files").insert({owner_id:currentUser.id,file_name:file.name,storage_path:path,mime_type:file.type||"application/octet-stream",file_size:file.size});
-   if(ins.error){await db.storage.from("private-vault").remove([path]);throw ins.error;}
+  "use strict";
+  // Public browser configuration only. Never paste a service_role or secret key here.
+  const SUPABASE_URL = "https://jrvxfhvblqyhstvslodx.supabase.co";
+  const SUPABASE_PUBLISHABLE_KEY = "PASTE_YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY_HERE";
+  const supabaseReady = !!(window.supabase && SUPABASE_PUBLISHABLE_KEY && !SUPABASE_PUBLISHABLE_KEY.startsWith("PASTE_"));
+  const db = supabaseReady ? window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY) : null;
+
+  const $ = id => document.getElementById(id);
+  let authMode = "signin";
+  $("year").textContent = new Date().getFullYear();
+
+  // Logo skeleton remains visible until logo.jpg loads or fails.
+  const logo = $("siteLogo"), logoShell = $("logoShell");
+  logo.addEventListener("load", () => { logo.classList.add("ready"); logoShell.classList.add("loaded"); });
+  logo.addEventListener("error", () => { logoShell.classList.add("loaded"); logo.alt = "SM"; });
+  if (logo.complete && logo.naturalWidth) { logo.classList.add("ready"); logoShell.classList.add("loaded"); }
+
+  $("menuBtn").addEventListener("click", () => $("navLinks").classList.toggle("open"));
+  document.querySelectorAll("#navLinks a").forEach(a => a.addEventListener("click", () => $("navLinks").classList.remove("open")));
+
+  function showModal(mode="signin") {
+    $("authModal").classList.add("show");
+    setMode(mode);
+    $("authMessage").className = "message";
+    $("authMessage").textContent = "";
   }
-  $("vaultUpload").value="";setNotice("vaultNotice","Upload complete. Your files are saved in the private vault.");await loadVault();
- }catch(err){console.error(err);setNotice("vaultNotice",err.message||"Upload failed.",true);}
- finally{btn.disabled=false;btn.textContent="Upload to private vault";}
-}
-async function downloadVaultFile(item){
- setNotice("vaultNotice","Preparing private download…");const {data,error}=await db.storage.from("private-vault").download(item.storage_path);if(error){setNotice("vaultNotice",error.message,true);return;}
- const url=URL.createObjectURL(data);const a=document.createElement("a");a.href=url;a.download=item.file_name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);setNotice("vaultNotice","Download started.");
-}
-async function deleteVaultFile(item){
- if(!confirm("Permanently delete this saved file from your private vault?"))return;
- const {error}=await db.from("private_vault_files").delete().eq("id",item.id);if(error){setNotice("vaultNotice",error.message,true);return;}
- const removed=await db.storage.from("private-vault").remove([item.storage_path]);if(removed.error){setNotice("vaultNotice","File record removed, but storage cleanup failed: "+removed.error.message,true);return;}
- setNotice("vaultNotice","File deleted from your private vault.");await loadVault();
-}
-$("vaultUploadBtn").addEventListener("click",uploadVaultFiles);$("vaultRefreshBtn").addEventListener("click",loadVault);
-$("signOutBtn").addEventListener("click",async()=>{const {error}=await db.auth.signOut();if(error){setNotice("saveNotice",error.message,true);return;}await refreshAuth();setNotice("loginNotice","You have signed out.");});
-document.querySelectorAll(".adminTab").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".adminTab").forEach(b=>b.classList.toggle("active",b===btn));document.querySelectorAll(".editorPane").forEach(p=>p.classList.toggle("hidden",p.id!==btn.dataset.pane));}));
-function commaList(s){return s.split(",").map(x=>x.trim()).filter(Boolean).slice(0,30);}
-function readEditor(){
- const projects=$("fProjects").value.split("\n").map(line=>line.trim()).filter(Boolean).map(line=>{const [title,...rest]=line.split("|");const description=rest.shift()||"";const category=rest.join("|").trim()||"PROJECT";return{title:title.trim(),description:description.trim(),category};}).filter(x=>x.title).slice(0,12);
- return {id:1,full_name:$("fName").value.trim()||"Ssemakula Martin",role:$("fRole").value.trim(),intro:$("fIntro").value.trim(),tagline:$("fTagline").value.trim(),location:$("fLocation").value.trim(),card_text:$("fCardText").value.trim(),about_lead:$("fAboutLead").value.trim(),about_text:$("fAboutText").value.trim(),biography:$("fBio").value.trim(),school:$("fSchool").value.trim(),interests:commaList($("fInterests").value),skills:commaList($("fSkills").value),achievements:$("fAchievements").value.trim(),public_email:$("fEmail").value.trim(),github_url:$("fGithub").value.trim(),website_url:$("fWebsite").value.trim(),journal_text:$("fJournal").value.trim(),contact_text:$("fContactText").value.trim(),projects};
-}
-$("profileForm").addEventListener("submit",async e=>{
- e.preventDefault();if(!currentUser){setNotice("saveNotice","Please sign in first.",true);return;}
- const save=$("saveBtn");save.disabled=true;save.textContent="Saving…";setNotice("saveNotice","Saving your public profile…");
- try{
-  const record=readEditor();
-  const avatar=$("fAvatar").files[0];
-  if(avatar){if(avatar.size>5*1024*1024)throw new Error("Profile photo is larger than 5 MB.");const ext=avatar.name.split(".").pop().toLowerCase();const path=currentUser.id+"/profile-"+Date.now()+"."+ext;const up=await db.storage.from("site-photos").upload(path,avatar,{upsert:true,contentType:avatar.type});if(up.error)throw up.error;const pub=db.storage.from("site-photos").getPublicUrl(path);record.avatar_url=pub.data.publicUrl;}
-  else record.avatar_url=profile.avatar_url||"";
-  const {error}=await db.from("site_profile").upsert(record,{onConflict:"id"});if(error)throw error;
-  const galleryFiles=[...$("fGallery").files];
-  for(const file of galleryFiles){if(file.size>5*1024*1024)throw new Error(file.name+" is larger than 5 MB.");const ext=file.name.split(".").pop().toLowerCase();const path=currentUser.id+"/gallery-"+crypto.randomUUID()+"."+ext;const up=await db.storage.from("site-photos").upload(path,file,{contentType:file.type});if(up.error)throw up.error;const url=db.storage.from("site-photos").getPublicUrl(path).data.publicUrl;const ins=await db.from("site_gallery").insert({owner_id:currentUser.id,storage_path:path,public_url:url,caption:file.name.replace(/\.[^.]+$/,""),is_visible:true});if(ins.error)throw ins.error;}
-  $("fAvatar").value="";$("fGallery").value="";await loadPublic();await loadEditor();setNotice("saveNotice","Saved and published. Your public website has been updated.");
- }catch(err){console.error(err);setNotice("saveNotice",err.message||"Could not save changes.",true);}
- finally{save.disabled=false;save.textContent="Save and publish changes";}
-});
-$("reloadBtn").addEventListener("click",loadEditor);
-async function deleteGalleryItem(item){
- if(!confirm("Remove this photograph from the public gallery?"))return;
- const {error}=await db.from("site_gallery").delete().eq("id",item.id);
- if(error){setNotice("saveNotice",error.message,true);return;}
- await db.storage.from("site-photos").remove([item.storage_path]);await loadPublic();await loadOwnerGallery();setNotice("saveNotice","Photograph removed.");
-}
-loadPublic();refreshAuth();
-db.auth.onAuthStateChange((event,session)=>{currentUser=session?.user||null;setTimeout(refreshAuth,0);});
+  function hideModal(){ $("authModal").classList.remove("show"); }
+  function setMode(mode) {
+    authMode = mode;
+    document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.mode === mode));
+    $("signupFields").hidden = mode !== "signup";
+    $("authTitle").textContent = mode === "signup" ? "Join the community" : "Member access";
+    $("authSubmit").textContent = mode === "signup" ? "Create account" : "Sign in";
+    $("password").autocomplete = mode === "signup" ? "new-password" : "current-password";
+  }
+  function notice(message, type="error") {
+    const el = $("authMessage"); el.textContent = message; el.className = "message show " + type;
+  }
+  ["loginTop","loginHero"].forEach(id => $(id).addEventListener("click", () => showModal("signin")));
+  ["joinTop","joinCommunity"].forEach(id => $(id).addEventListener("click", () => showModal("signup")));
+  $("closeModal").addEventListener("click", hideModal);
+  $("authModal").addEventListener("click", e => { if (e.target === $("authModal")) hideModal(); });
+  document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => setMode(t.dataset.mode)));
+
+  function showMember(user, profile) {
+    $("memberPanel").classList.add("show");
+    $("memberName").textContent = profile?.full_name || user.email || "Community member";
+    $("memberEmail").textContent = user.email || "";
+    const role = profile?.role || "student";
+    $("memberRole").textContent = role === "admin" || role === "super_admin" ? "Approved administrator account" : "Community member";
+    // Admin dashboard is intentionally not exposed here until approved admin workflows and RLS are configured.
+  }
+  function clearMember(){ $("memberPanel").classList.remove("show"); }
+
+  async function refreshSession() {
+    if (!db) return;
+    const {data:{session}} = await db.auth.getSession();
+    if (!session?.user) { clearMember(); return; }
+    let profile = null;
+    const {data,error} = await db.from("profiles").select("full_name,role").eq("id",session.user.id).maybeSingle();
+    if (!error) profile = data;
+    showMember(session.user, profile);
+  }
+
+  $("authForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    if (!db) { notice("Supabase is not configured yet. Add your project's publishable (or legacy anon) key in the JavaScript configuration near the bottom of index.html."); return; }
+    const email = $("email").value.trim();
+    const password = $("password").value;
+    const submit = $("authSubmit");
+    submit.disabled = true; submit.textContent = "Please wait…";
+    try {
+      if (authMode === "signup") {
+        const full_name = $("fullName").value.trim();
+        const school = $("school").value.trim();
+        const interests = $("interests").value.trim();
+        if (!full_name) throw new Error("Please enter your full name.");
+        const {data,error} = await db.auth.signUp({
+          email, password,
+          options:{ data:{ full_name, school, interests } }
+        });
+        if (error) throw error;
+        if (data.session) {
+          notice("Your account has been created. Welcome to the community.", "ok");
+          await refreshSession();
+          setTimeout(hideModal, 1100);
+        } else {
+          notice("Registration submitted. Check your email for the confirmation link, then sign in.", "ok");
+        }
+      } else {
+        const {data,error} = await db.auth.signInWithPassword({email,password});
+        if (error) throw error;
+        notice("Signed in successfully.", "ok");
+        await refreshSession();
+        setTimeout(hideModal, 700);
+      }
+    } catch(err) {
+      notice(err?.message || "Something went wrong. Please try again.");
+    } finally {
+      submit.disabled = false;
+      submit.textContent = authMode === "signup" ? "Create account" : "Sign in";
+    }
+  });
+
+  $("logoutBtn").addEventListener("click", async () => {
+    if (!db) return;
+    const {error} = await db.auth.signOut();
+    if (error) alert(error.message);
+    clearMember();
+  });
+
+  if (db) {
+    refreshSession();
+    db.auth.onAuthStateChange((_event, _session) => refreshSession());
+  }
 })();
 </script>
 </body>
